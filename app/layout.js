@@ -54,9 +54,12 @@ export const metadata = {
     images: ["/images/logo.png"],
   },
   icons: {
-    icon: "/images/logo.png",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/images/logo.png", type: "image/png" },
+    ],
     apple: "/images/logo.png",
-    shortcut: "/images/logo.png",
+    shortcut: "/favicon.svg",
   },
   manifest: "/manifest.json",
   alternates: {

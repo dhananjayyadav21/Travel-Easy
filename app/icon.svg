@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Purple background -->
+  <rect width="64" height="64" rx="14" fill="#7C3AED"/>
+
+  <!-- Road -->
+  <path d="M10 50 Q32 44 54 50" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <line x1="32" y1="45" x2="32" y2="51" stroke="white" stroke-width="1.5" stroke-dasharray="2,2" opacity="0.6"/>
+
+  <!-- Car body -->
+  <rect x="16" y="30" width="32" height="14" rx="4" fill="white"/>
+
+  <!-- Car roof / cabin -->
+  <path d="M22 30 L26 20 Q32 17 38 20 L42 30Z" fill="white"/>
+
+  <!-- Windshield -->
+  <path d="M24.5 30 L27.5 22 Q32 20 36.5 22 L39.5 30Z" fill="#7C3AED" opacity="0.35"/>
+
+  <!-- Left wheel -->
+  <circle cx="23" cy="44" r="5" fill="#5B21B6"/>
+  <circle cx="23" cy="44" r="2.5" fill="white" opacity="0.4"/>
+
+  <!-- Right wheel -->
+  <circle cx="41" cy="44" r="5" fill="#5B21B6"/>
+  <circle cx="41" cy="44" r="2.5" fill="white" opacity="0.4"/>
+
+  <!-- Headlights -->
+  <rect x="12" y="34" width="5" height="3" rx="1.5" fill="#FDE68A"/>
+  <rect x="47" y="34" width="5" height="3" rx="1.5" fill="#FDE68A"/>
+</svg>
