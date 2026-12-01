@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# demo — recorded clips, rendered output, and local secrets
+demo/node_modules/
+demo/clips/
+demo/output/
+demo/.env.demo
+demo/scripts/debug-login.js
+demo/scripts/debug-pass-login.js

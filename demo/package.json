@@ -1,0 +1,13 @@
+{
+  "name": "traveleasyhai-demo",
+  "version": "1.0.0",
+  "description": "Playwright demo recording scripts for TravelEasyHai",
+  "scripts": {
+    "record": "node scripts/record.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.0"
+  }
+}
