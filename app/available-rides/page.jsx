@@ -5,7 +5,7 @@ import { ArrowLeft, SlidersHorizontal, ChevronDown, Search, X } from "lucide-rea
 import RoleRoute from "@/utils/RoleRoute";
 import TravelerBottomNav from "@/components/TravelerBottomNav";
 
-/* â"€â"€ Trip card (inline, no booking context needed) â"€â"€ */
+/* -- Trip card (inline, no booking context needed) -- */
 import { Star, Clock, MapPin } from "lucide-react";
 
 function RideCard({ trip }) {
@@ -132,7 +132,7 @@ function RideCard({ trip }) {
     );
 }
 
-/* â"€â"€ Sort options â"€â"€ */
+/* -- Sort options -- */
 const SORT_OPTIONS = [
     { label: "Earliest",   value: "earliest" },
     { label: "Cheapest",   value: "cheapest" },
@@ -148,7 +148,7 @@ function sortTrips(trips, sort) {
     if (sort === "seats") {
         return copy.sort((a, b) => ((b.seats || 0) - (b.bookedseats || 0)) - ((a.seats || 0) - (a.bookedseats || 0)));
     }
-    // earliest â€" by date + time
+    // earliest - by date + time
     return copy.sort((a, b) => {
         const da = new Date(`${a.date || ""}T${a.time || "00:00"}`);
         const db = new Date(`${b.date || ""}T${b.time || "00:00"}`);
@@ -156,7 +156,7 @@ function sortTrips(trips, sort) {
     });
 }
 
-/* â"€â"€ Main page content â"€â"€ */
+/* -- Main page content -- */
 function AvailableRidesContent() {
     const router = useRouter();
     const searchParams = useSearchParams();
@@ -212,7 +212,7 @@ function AvailableRidesContent() {
         <RoleRoute role="traveler">
             <div className="min-h-screen md:min-h-[calc(100vh-56px)] bg-[#F5F3FF]">
 
-                {/* â"€â"€ HEADER â"€â"€ */}
+                {/* -- HEADER -- */}
                 <div className="w-full bg-white border-b border-gray-100 sticky top-0 md:top-14 z-20 shadow-sm overflow-hidden">
                     <div className="w-full md:w-3/5 lg:w-2/5 mx-auto px-4 py-3 flex items-center gap-3">
                         <button
@@ -299,7 +299,7 @@ function AvailableRidesContent() {
                     </div>
                 </div>
 
-                {/* â"€â"€ RIDE LIST â"€â"€ */}
+                {/* -- RIDE LIST -- */}
                 <div className="w-full md:w-3/5 lg:w-2/5 mx-auto px-4 pt-4 pb-24 flex flex-col gap-3">
                     {loading ? (
                         /* skeleton */
@@ -341,7 +341,7 @@ function AvailableRidesContent() {
     );
 }
 
-/* â"€â"€ Wrap in Suspense for useSearchParams â"€â"€ */
+/* -- Wrap in Suspense for useSearchParams -- */
 export default function AvailableRides() {
     return (
         <Suspense fallback={

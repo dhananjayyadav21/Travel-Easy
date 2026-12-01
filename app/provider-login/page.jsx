@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { Loader2, X, Eye, EyeOff } from "lucide-react";
 
-// â"€â"€ Driver character illustration â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€â"€
+// -- Driver character illustration --
 function DriverIllustration() {
     return (
         <svg viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-44 drop-shadow-2xl mx-auto">
@@ -163,7 +163,7 @@ export default function DriverLogin() {
         }
     };
 
-    // â"€â"€ Password login â"€â"€
+    // -- Password login --
     const handlePasswordLogin = async () => {
         setError("");
         if (!email.trim()) return setError("Email is required");

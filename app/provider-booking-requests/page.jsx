@@ -337,7 +337,7 @@ function BookingRequestCard({ booking, processing, onAccept, onReject, past }) {
                     </div>
                 )}
 
-                {/* Past active â€" accepted badge + cancel side by side */}
+                {/* Past active - accepted badge + cancel side by side */}
                 {past && isActive && (
                     <div className="flex gap-3">
                         <div className="flex-1 h-12 rounded-xl bg-green-100 text-green-600 text-xs font-bold flex items-center justify-center shadow-sm">

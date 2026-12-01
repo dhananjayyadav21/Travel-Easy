@@ -163,11 +163,13 @@ export default function ProfilePage() {
             <div className="min-h-screen md:min-h-[calc(100vh-56px)] bg-white">
 
                 {/* Header */}
-                <div className="px-5 pt-5 pb-2 flex items-center gap-3">
-                    <button onClick={() => router.back()} className="p-1">
-                        <ArrowLeft size={22} className="text-gray-800" />
-                    </button>
-                    <h1 className="text-lg font-extrabold text-gray-900">Profile</h1>
+                <div className="bg-white sticky top-0 md:top-14 z-20 border-b border-gray-100 shadow-sm">
+                    <div className="w-full md:w-3/5 lg:w-2/5 mx-auto px-4 h-14 flex items-center gap-3">
+                        <button onClick={() => router.back()} className="w-9 h-9 rounded-xl bg-gray-50 border border-gray-200 flex items-center justify-center hover:bg-violet-50 hover:border-violet-200 transition flex-shrink-0">
+                            <ArrowLeft size={18} className="text-gray-700" />
+                        </button>
+                        <h1 className="text-base font-extrabold text-gray-900">Profile</h1>
+                    </div>
                 </div>
 
                 <div className="w-full md:w-3/5 lg:w-2/5 mx-auto px-4 pb-28">
