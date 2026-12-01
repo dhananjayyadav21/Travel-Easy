@@ -610,11 +610,11 @@ async function seed() {
 
   // ── 2. Demo provider's trips ─────────────────────────────────────────────
 
-  await Trip.deleteMany({ provider: provider._id });
+  await Trip.deleteMany({ creator: provider._id });
 
   const createdDemoTrips = [];
   for (const tripData of DEMO_TRIPS) {
-    const trip = await Trip.create({ ...tripData, provider: provider._id });
+    const trip = await Trip.create({ ...tripData, creator: provider._id });
     createdDemoTrips.push(trip);
     console.log(`✅ Demo trip: ${trip.source} → ${trip.destination} (${trip.status})`);
   }
@@ -681,10 +681,10 @@ async function seed() {
     const trips = EXTRA_TRIPS_PER_PROVIDER[i] || [];
 
     // Clear old seed trips for this provider
-    await Trip.deleteMany({ provider: p._id });
+    await Trip.deleteMany({ creator: p._id });
 
     for (const tripData of trips) {
-      const trip = await Trip.create({ ...tripData, provider: p._id });
+      const trip = await Trip.create({ ...tripData, creator: p._id });
       allExtraTrips.push(trip);
     }
     console.log(`  ✅ ${trips.length} trips for ${p.name}`);
