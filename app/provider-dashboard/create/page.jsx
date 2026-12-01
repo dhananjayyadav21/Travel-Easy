@@ -23,7 +23,7 @@ export default function CreateRidePage() {
     const [submitted, setSubmitted] = useState(false);
     const [error, setError] = useState("");
 
-    const pricePerSeat = trip.kilometer ? Math.round(parseInt(trip.kilometer) * 8) : null;
+    const pricePerSeat = trip.kilometer ? Math.round(parseInt(trip.kilometer) * 4) : null;
 
     const calculateDistance = async (src, dst) => {
         if (!src || !dst || !window.google) return;

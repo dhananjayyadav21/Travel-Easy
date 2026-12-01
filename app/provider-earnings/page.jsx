@@ -62,7 +62,7 @@ export default function ProviderEarningsPage() {
     });
 
     const totalEarnings = filteredTrips.reduce(
-        (sum, t) => sum + (t.kilometer || 0) * 8 * (t.bookedseats || 0),
+        (sum, t) => sum + (t.kilometer || 0) * 4 * (t.bookedseats || 0),
         0
     );
 
@@ -72,7 +72,7 @@ export default function ProviderEarningsPage() {
     last7.forEach(d => { earningsByDay[d] = 0; });
     trips.forEach(t => {
         if (t.date && earningsByDay[t.date] !== undefined && t.status !== "Cancelled") {
-            earningsByDay[t.date] += (t.kilometer || 0) * 8 * (t.bookedseats || 0);
+            earningsByDay[t.date] += (t.kilometer || 0) * 4 * (t.bookedseats || 0);
         }
     });
     const barValues = last7.map(d => earningsByDay[d]);
@@ -85,7 +85,7 @@ export default function ProviderEarningsPage() {
 
     // Percentage change vs previous period (simple: compare first half vs second half of trips)
     const half = Math.floor(filteredTrips.length / 2);
-    const prevEarnings = filteredTrips.slice(0, half).reduce((s, t) => s + (t.kilometer || 0) * 8 * (t.bookedseats || 0), 0);
+    const prevEarnings = filteredTrips.slice(0, half).reduce((s, t) => s + (t.kilometer || 0) * 4 * (t.bookedseats || 0), 0);
     const pctChange = prevEarnings > 0 ? Math.round(((totalEarnings - prevEarnings) / prevEarnings) * 100) : null;
 
     const BAR_H = 80;
@@ -191,7 +191,7 @@ export default function ProviderEarningsPage() {
                             <p className="text-sm font-bold text-gray-900 mb-3">Ride Breakdown</p>
                             <div className="space-y-2">
                                 {filteredTrips.slice(0, 5).map(t => {
-                                    const earned = (t.kilometer || 0) * 8 * (t.bookedseats || 0);
+                                    const earned = (t.kilometer || 0) * 4 * (t.bookedseats || 0);
                                     return (
                                         <div key={t._id} className="bg-white rounded-2xl border border-violet-100 shadow-sm px-4 py-3 flex items-center justify-between">
                                             <div>

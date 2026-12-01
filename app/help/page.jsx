@@ -14,7 +14,7 @@ const FAQS = [
             },
             {
                 q: "Can I book multiple seats at once?",
-                a: "Yes! On the booking page, you can select multiple available seats in one go. The fare is calculated per seat × ₹8 per km.",
+                a: "Yes! On the booking page, you can select multiple available seats in one go. The fare is calculated per seat × ₹4 per km.",
             },
             {
                 q: "How do I cancel a booking?",
@@ -43,7 +43,7 @@ const FAQS = [
             },
             {
                 q: "How is the fare calculated?",
-                a: "Fare = Number of seats × ₹8 per km × distance + ₹15 platform fee. The exact amount is shown before you confirm the booking — no surprises.",
+                a: "Fare = Number of seats × ₹4 per km × distance + ₹20 platform fee. The exact amount is shown before you confirm the booking — no surprises.",
             },
             {
                 q: "Can a driver charge more than the displayed fare?",

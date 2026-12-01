@@ -49,7 +49,7 @@ export default function ProviderDashboard() {
     const today = getTodayDateStr();
     const todayEarnings = recentTrips
         .filter(t => t.date === today && t.status !== "Cancelled")
-        .reduce((sum, t) => sum + ((t.kilometer || 0) * 8 * (t.bookedseats || 0)), 0);
+        .reduce((sum, t) => sum + ((t.kilometer || 0) * 4 * (t.bookedseats || 0)), 0);
     const totalRides = recentTrips.length;
 
     return (
@@ -142,7 +142,7 @@ export default function ProviderDashboard() {
                             </div>
                             <div className="flex flex-col gap-3">
                                 {recentTrips.slice(0, 3).map(t => {
-                                    const price = (t.kilometer || 0) * 8 * (t.bookedseats || 0);
+                                    const price = (t.kilometer || 0) * 4 * (t.bookedseats || 0);
                                     return (
                                         <Link key={t._id} href={`/providertrips/${t._id}`} className="block">
                                             <div className="bg-white rounded-2xl shadow-sm p-4 hover:shadow-md transition-all flex items-center gap-3">

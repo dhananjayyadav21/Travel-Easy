@@ -10,7 +10,7 @@ const SLIDES = [
     },
     {
         title: "Safe & Affordable\nRides",
-        desc: "Verified providers, live GPS tracking, just ₹8/km.",
+        desc: "Verified providers, live GPS tracking, just ₹4/km.",
         illustration: "shield",
     },
     {

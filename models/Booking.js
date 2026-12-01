@@ -15,7 +15,7 @@ const bookingSchema = new mongoose.Schema(
         numberOfSeats: { type: Number, required: true },
 
         kilometers: { type: Number, required: true },
-        ratePerKm: { type: Number, required: true, default: 8 },
+        ratePerKm: { type: Number, required: true, default: 4 },
         totalPrice: { type: Number, required: true },
         date: { type: String, required: true },
 
