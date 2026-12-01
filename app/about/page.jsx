@@ -2,7 +2,16 @@ import Link from "next/link";
 import { ArrowLeft, MapPin, Shield, Zap, Users, TrendingUp, Heart } from "lucide-react";
 import Footer from "@/components/Footer";
 
-export const metadata = { title: "About Us — TravelEasyHai" };
+export const metadata = {
+  title: "About Us | TravelEasyHai — Affordable Carpooling in India",
+  description:
+    "Learn about TravelEasyHai — India's most affordable intercity carpooling platform. Our mission is to make travel accessible, eco-friendly, and affordable for every Indian.",
+  openGraph: {
+    title: "About TravelEasyHai",
+    description: "India's most affordable carpooling platform. Our mission: smart, affordable, eco-friendly intercity travel.",
+  },
+  alternates: { canonical: "https://traveleasyhai.vercel.app/about" },
+};
 
 export default function AboutPage() {
     return (

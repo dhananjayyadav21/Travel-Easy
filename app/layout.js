@@ -6,12 +6,61 @@ import GoogleMapsProvider from "@/components/GoogleMapsProvider";
 
 import PushNotificationSetup from "@/components/PushNotificationSetup";
 
+const BASE_URL = "https://traveleasyhai.vercel.app";
+
 export const metadata = {
-  title: "Travel Easy Hai | Affordable Seat Sharing",
-  description: "India's most affordable carpooling platform — share rides, save money, travel smart.",
+  metadataBase: new URL(BASE_URL),
+  title: {
+    default: "TravelEasyHai | Affordable Seat Sharing & Carpooling in India",
+    template: "%s | TravelEasyHai",
+  },
+  description:
+    "TravelEasyHai is India's most affordable carpooling platform. Book intercity ride-sharing seats, save money, and travel smart. Starting at just ₹4/km.",
+  keywords: [
+    "carpooling india", "ride sharing india", "intercity cab sharing",
+    "affordable travel india", "seat booking india", "mumbai pune carpool",
+    "delhi jaipur ride share", "travel easy hai", "traveleasyhai",
+    "shared cab booking", "cheap intercity travel",
+  ],
+  authors: [{ name: "TravelEasyHai", url: BASE_URL }],
+  creator: "TravelEasyHai",
+  publisher: "TravelEasyHai",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: BASE_URL,
+    siteName: "TravelEasyHai",
+    title: "TravelEasyHai | Affordable Seat Sharing & Carpooling in India",
+    description:
+      "India's most affordable carpooling platform. Book intercity ride-sharing seats, save money, and travel smart. Starting at just ₹4/km.",
+    images: [
+      {
+        url: "/images/logo.png",
+        width: 512,
+        height: 512,
+        alt: "TravelEasyHai Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "TravelEasyHai | Affordable Carpooling in India",
+    description: "Book intercity ride-sharing seats at just ₹4/km. Travel smart with TravelEasyHai.",
+    images: ["/images/logo.png"],
+  },
   icons: {
     icon: "/images/logo.png",
     apple: "/images/logo.png",
+    shortcut: "/images/logo.png",
+  },
+  manifest: "/manifest.json",
+  alternates: {
+    canonical: BASE_URL,
   },
 };
 

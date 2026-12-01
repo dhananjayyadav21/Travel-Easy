@@ -1,0 +1,17 @@
+{
+  "name": "TravelEasyHai",
+  "short_name": "TravelEasyHai",
+  "description": "India's most affordable carpooling platform. Book intercity ride-sharing seats at just ₹4/km.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
