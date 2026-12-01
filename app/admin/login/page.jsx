@@ -134,7 +134,7 @@ export default function AdminLogin() {
 
                 {/* Bottom label */}
                 <p className="text-center text-xs text-slate-600 mt-4">
-                    TravelEasyHai &middot; Admin Console &middot; v1.0
+                    TravelEasyHai {"·"} Admin Console {"·"} v1.0
                 </p>
             </div>
         </div>

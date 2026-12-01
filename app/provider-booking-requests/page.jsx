@@ -286,7 +286,7 @@ function BookingRequestCard({ booking, processing, onAccept, onReject, past }) {
                 <div className="mb-4">
                     <CarIllustration />
                     <p className="text-center text-base font-extrabold text-gray-900 mt-3">
-                        {booking.seatsBooked?.length || booking.numberOfSeats || 1} Seat{(booking.seatsBooked?.length || booking.numberOfSeats || 1) > 1 ? “s” : “”} &middot; &#8377;{booking.totalPrice?.toLocaleString(“en-IN”) || “—“}
+                        {booking.seatsBooked?.length || booking.numberOfSeats || 1} Seat{(booking.seatsBooked?.length || booking.numberOfSeats || 1) > 1 ? “s” : “”} {“·”} {“₹”}{booking.totalPrice?.toLocaleString(“en-IN”) || “—“}
                     </p>
                 </div>
 
@@ -341,7 +341,7 @@ function BookingRequestCard({ booking, processing, onAccept, onReject, past }) {
                 {past && isActive && (
                     <div className="flex gap-3">
                         <div className="flex-1 h-12 rounded-xl bg-green-100 text-green-600 text-xs font-bold flex items-center justify-center shadow-sm">
-                            Accepted &middot; Active
+                            Accepted {"·"} Active
                         </div>
                         <button
                             onClick={onReject}

@@ -79,7 +79,7 @@ function RideCard({ trip }) {
                     {/* Price */}
                     <div className="mb-1">
                         <span className="text-[22px] font-extrabold text-[#7C3AED] leading-none">
-                            &#8377;{totalPrice.toLocaleString("en-IN")}
+                            {"₹"}{totalPrice.toLocaleString("en-IN")}
                         </span>
                         <span className="text-xs text-gray-400 ml-0.5">/seat</span>
                     </div>
@@ -88,10 +88,10 @@ function RideCard({ trip }) {
                     <div className="flex items-center gap-1.5 mb-2">
                         <Clock size={11} className="text-gray-400 flex-shrink-0" />
                         <span className=”text-xs text-gray-500”>
-                            {trip.time || “—“} &bull; {formatDate(trip.date)}
+                            {trip.time || “—“} {“•”} {formatDate(trip.date)}
                         </span>
                         {trip.kilometer && (
-                            <span className=”text-xs text-gray-400”>&bull; {trip.kilometer} km</span>
+                            <span className=”text-xs text-gray-400”>{“•”} {trip.kilometer} km</span>
                         )}
                     </div>
 
