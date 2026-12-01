@@ -47,3 +47,4 @@ demo/output/
 demo/.env.demo
 demo/scripts/debug-login.js
 demo/scripts/debug-pass-login.js
+demo-accounts.txt
