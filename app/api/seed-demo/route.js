@@ -26,6 +26,7 @@ export async function POST(req) {
     const RIDER_EMAIL    = body.riderEmail    || "dhananjay1807d@gmail.com";
     const ADMIN_EMAIL    = body.adminEmail    || "admin@traveleasyhai.com";
     const ADMIN_PASSWORD = body.adminPassword || "Admin@1234";
+    const DEMO_PASSWORD  = "Travel@1234";
 
     // ── 1. Find demo accounts ─────────────────────────────────────────────────
     const [demoProvider, demoRider] = await Promise.all([
@@ -35,6 +36,13 @@ export async function POST(req) {
 
     if (!demoProvider) return NextResponse.json({ error: `Provider not found: ${PROVIDER_EMAIL}` }, { status: 404 });
     if (!demoRider)   return NextResponse.json({ error: `Rider not found: ${RIDER_EMAIL}` }, { status: 404 });
+
+    // ── 1b. Reset demo account passwords to Travel@1234 ──────────────────────
+    const demoHash = await bcrypt.hash(DEMO_PASSWORD, 10);
+    await Promise.all([
+        User.updateOne({ _id: demoProvider._id }, { $set: { password: demoHash, isVerified: true } }),
+        User.updateOne({ _id: demoRider._id },    { $set: { password: demoHash, isVerified: true } }),
+    ]);
 
     // ── 2. Create / ensure admin account ──────────────────────────────────────
     let admin = await User.findOne({ email: ADMIN_EMAIL });
