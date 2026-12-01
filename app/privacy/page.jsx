@@ -45,7 +45,7 @@ export default function PrivacyPage() {
                             { label: "Name & Email",    desc: "Required to create your account and send booking confirmations." },
                             { label: "Phone Number",    desc: "Used to connect you with your driver and for OTP-based login." },
                             { label: "Location Data",   desc: "Collected during active rides for GPS tracking and route calculation. Never stored after the ride ends." },
-                            { label: "Payment Method",  desc: "We store your payment preference (UPI, cash) but do not store card or bank details." },
+                            { label: "Payment Method",  desc: "We store your payment preference (online/cash) but do not store card or bank details." },
                             { label: "Device & Usage",  desc: "Basic app usage data (pages visited, errors) to improve our service." },
                         ].map(({ label, desc }) => (
                             <li key={label} className="flex items-start gap-2">
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
                             "Process and confirm your bookings",
                             "Connect you with your driver for coordination",
                             "Send OTP codes and ride notifications via email/SMS",
-                            "Calculate distances and pricing (₹8/km per seat)",
+                            "Calculate distances and pricing (₹4/km per seat)",
                             "Ensure safety through driver verification",
                             "Resolve disputes and provide customer support",
                             "Improve app performance and fix bugs",

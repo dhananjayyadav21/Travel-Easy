@@ -66,7 +66,7 @@ export default function TermsPage() {
                         <li className="flex items-start gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 flex-shrink-0" /><span><strong className="text-gray-800">Pay on Arrival:</strong> All payments are made directly to the driver at the end of the ride. TravelEasyHai does not process payments.</span></li>
                         <li className="flex items-start gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 flex-shrink-0" /><span><strong className="text-gray-800">No-Show Policy:</strong> If you do not show up at the agreed meeting point within 15 minutes of departure time, the driver may cancel your booking without refund.</span></li>
                         <li className="flex items-start gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 flex-shrink-0" /><span><strong className="text-gray-800">Cancellation:</strong> Travellers may cancel bookings at any time before the ride departs. Drivers may cancel for valid reasons (vehicle issues, emergency) with notice.</span></li>
-                        <li className="flex items-start gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 flex-shrink-0" /><span><strong className="text-gray-800">Pricing:</strong> The fare is calculated at ₹8 per kilometre per seat plus a ₹15 platform fee. Drivers cannot charge more than the displayed fare.</span></li>
+                        <li className="flex items-start gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-2 flex-shrink-0" /><span><strong className="text-gray-800">Pricing:</strong> The fare is calculated at ₹4 per kilometre per seat plus a ₹20 platform fee. Drivers cannot charge more than the displayed fare.</span></li>
                     </ul>
                 </Section>
 
@@ -109,7 +109,7 @@ export default function TermsPage() {
                         We are not liable for: accidents or injuries during a ride, loss of property, delays, or disputes between travellers and drivers. All rides are arranged at the users' own risk.
                     </p>
                     <p>
-                        Our maximum liability to you for any claim shall not exceed the platform fee (₹15) paid for the specific booking in question.
+                        Our maximum liability to you for any claim shall not exceed the platform fee (₹20) paid for the specific booking in question.
                     </p>
                 </Section>
 

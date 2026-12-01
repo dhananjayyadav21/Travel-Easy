@@ -43,7 +43,10 @@ export default function ContactPage() {
                         <MessageSquare size={24} className="text-white" />
                     </div>
                     <h2 className="text-xl font-extrabold text-white mb-2">We're here to help</h2>
-                    <p className="text-sm text-violet-200">Reach out to us anytime. We typically respond within 2 hours during working hours.</p>
+                    <p className="text-sm text-violet-200 leading-relaxed max-w-xs mx-auto">
+                        Got a question about a booking, a safety concern, or just want to give us feedback?
+                        We respond within <strong className="text-white">2 hours</strong> on working days.
+                    </p>
                 </div>
 
                 {/* Contact methods */}
